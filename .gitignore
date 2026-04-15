@@ -1,0 +1,16 @@
+.venv/
+venv/
+__pycache__/
+*.pyc
+.DS_Store
+
+# data / generated artifacts
+data/
+runs/
+runs73/
+*.npy
+*.pt
+*.pth
+*.ckpt
+*.bin
+*.log
